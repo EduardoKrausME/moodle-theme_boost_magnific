@@ -2,6 +2,14 @@
 
 Entries below document changes verified between consecutive **published** GitHub release tags. A version-only entry identifies releases that changed no runtime files.
 
+## 9.8.10 - 2026-11-21
+
+- Changed the exported `--bs-secondary` CSS variable to use the theme's configured SCSS secondary color instead of a fixed value.
+- Added a repository security reporting policy and normalized punctuation in bundled theme language strings and template comments.
+- Adjusted the Quick Start color control formatting to meet coding standards.
+
+**Comparison:** [9.8.9...9.8.10](https://github.com/EduardoKrausME/moodle-theme_boost_magnific/compare/9.8.9...9.8.10)
+
 ## 9.8.9 - 2026-11-02
 
 - Updated the plugin version and release metadata only; no other files changed.
