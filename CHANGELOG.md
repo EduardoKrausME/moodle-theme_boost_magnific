@@ -2,10 +2,12 @@
 
 Entries below document changes verified between consecutive **published** GitHub release tags. A version-only entry identifies releases that changed no runtime files.
 
-## 9.8.11 - 2026-12-15 (pending release)
+## 9.8.11 - 2026-12-15
 
 - Restore Moodle end-of-body JavaScript in the login layout, fixing WebAuthn MFA and other AMD initialization (Boost Magnific issue #59).
 - Validate editor request parameters using Moodle APIs and prevent authorized previews from contaminating the shared frontpage cache.
+
+**Comparison:** [9.8.10...9.8.11](https://github.com/EduardoKrausME/moodle-theme_boost_magnific/compare/9.8.10...9.8.11)
 
 ## 9.8.10 - 2026-11-21
 
